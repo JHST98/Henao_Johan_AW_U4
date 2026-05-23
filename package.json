@@ -6,6 +6,7 @@
   "main": "app.js",
   "scripts": {
     "dev": "nodemon app.js",
+    "start": "node app.js",
     "seed": "node seed.js"
   },
   "keywords": [],
@@ -26,4 +27,6 @@
   "devDependencies": {
     "nodemon": "^3.1.14"
   }
+
+  
 }
